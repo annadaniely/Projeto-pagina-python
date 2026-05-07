@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav id="navbar">
+        
+        <img src="pythonc.png" alt="imagem do python" height="50px">
+        <header>Manual Python</header>
+        <ul>
+            <li class="first">
+                <a class="nav-link" href="#Introdução_ao_Python">Introdução ao Python</a>
+            </li>
+            <li class="first">
+                <a class="nav-link" href="#Hello_World!">Hello World!</a>
+            </li>
+            <li class="first">
+                <a class="nav-link" href="#Tipos_de_Variáveis">Tipos de Variáveis</a>
+            </li>
+            <li class="first">
+                <a class="nav-link" href="#If_e_Else">If e Else</a>
+            </li>
+            <li class="first">
+                <a class="nav-link" href="#Estruturas_de_Repetição_no_Python">Estruturas de Repetição no Python</a>
+            </li>
+        </ul>
+    </nav>
+    <main id="main-doc">
+    <section class="main-section" id="Introdução_ao_Python">
+        <header id="Introdução ao Python">Introdução ao Python</header>
+        <p>O Python é uma das linguagens de programação mais utilizadas no mundo atual, desde a programação de aplicativos até a construção de inteligências artificiais.</p>
+        <p>De acordo com a pesquisa Python Developers Survey 2023 Results”, realizada pela JetBrains, o Python é umas das linguagens que mais crescem em relevância e valorização pelas empresas.</p>
+        <p>Isso se deve especialmente a três características: <strong>agilidade, praticidade e versatilidade</strong>, sobretudo para projetos mais complexos.</p>
+      </section>
+      <section class="main-section" id="Hello_World!">
+        <header id="Hello World!">Hello World!</header>
+        <p>A função print tem como objetivo imprimir informações na tela, seja no terminal ou no console. Essa é uma função padrão do Python, ou seja, não precisamos importar nenhum módulo ou biblioteca para utilizá-la.</p>
+            <h3>Dê seu primeiro Hello Word</h3>
+        <code>Print("Hello Word!")</code>
+      </section>
+       <section class="main-section" id="Tipos_de_Variáveis">
+        <header id="Tipos de Variáveis">Tipos de Variáveis</header>
+        <ul>
+            <li>Ponto Flutuante ou Decimal (float);</li>
+            <li>Tipo Complexo (complex);</li>
+            <li>String (str);</li>
+            <li>Inteiro (int);</li>
+            <li>List (list);</li>
+           
+        </ul>
+      </section>
+      <section class="main-section" id="If_e_Else">
+        <header id="If e Else" >If e Else</header>
+        <h2>If</h2>
+          <p>Utilizamos o if em um programa quando pretendemos verificar se uma ação é verdadeira e executar o bloco de código contido em seu escopo.</p>
+          <code>media = 7 <br>if media > 6.9:<br> print(“Você foi aprovado)”</code>
+          
+          <h2>Else</h2>
+          <p>Se usarmos o if/else em conjunto, faremos com que uma das ações presentes no código sejam executadas, pois se determinada condição (if) for verdadeira, o programa executará uma ação.</p>
+          <p>Caso não seja verdadeira, executaremos o else, ou seja, outra ação. Desse modo, testamos se uma condição é verdadeira.</p>
+          <code>media = 5<br>
+if media < 4.9:<br>
+print(“Você foi reprovado”)<br>
+else:<br>
+    print(“Você foi aprovado”)<code><br>
+      </section>
+      <section class="main-section" id="Estruturas_de_Repetição_no_Python">
+        <header id="Estruturas de Repetição no Python">Estruturas de Repetição no Python</header>
+        <p>As estruturas de repetição são utilizadas quando queremos que um bloco de código seja executado várias vezes. Em Python podemos fazer isso de duas formas: utilizando for ou while.</p>
+        <h2>For</h2>
+        <p>Utilizamos o for quando queremos iterar sobre um bloco de código por um determinado número de vezes.</p><br>
+<code>for i in range(1,10):<br>
+    print(i)</code>
+        <h2>While</h2>
+        <p>A outra forma de repetir a execução de um trecho de código até que uma condição seja satisfeita é utilizar o while.</p>
+        <p>Ou seja, é necessário que uma expressão booleana dada seja verdadeira. A partir do momento que ela se tornar falsa, o while para.</p>
+        <code>gastos=0<br>
+valor_gasto=0<br>
+while gastos < 1000<br>
+    valor_gasto = int(input(“Digite o valor gasto”))<br>
+    gastos = gastos + valor_gasto<br>
+print(gastos)<br>
+<br>
+Digite o valor do novo gasto 20<br>
+Digite o valor do novo gasto 500<br>
+Digite o valor do novo gasto 480<br>
+1000<code>
+      </section>
+    </main> 
+</body>
+</html>
